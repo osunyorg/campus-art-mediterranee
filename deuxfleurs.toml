@@ -767,6 +767,10 @@ from = "/agenda/evenementiel/plein-air/index.html"
 to = "/agenda/par-type-d-evenement/plein-air/"
 
 [[redirects]]
+from = "/agenda/2027/la-nuit-du-modele-vivant-1/exposition-nuit-du-modele-vivant-1-1/index.html"
+to = "/agenda/2027/la-nuit-du-modele-vivant-1/exposition-nuit-du-modele-vivant-2/"
+
+[[redirects]]
 from = "/cfpi/index.html"
 to = "/se-former/formations-continus/cfpi/"
 
