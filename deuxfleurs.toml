@@ -939,6 +939,10 @@ from = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/cours
 to = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/ateliers-adultes/hors-cadre/"
 
 [[redirects]]
+from = "/agenda/2027/la-nuit-du-modele-vivant/index.html"
+to = "/agenda/2027/la-nuit-du-modele-vivant-1/"
+
+[[redirects]]
 from = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/cours-et-stages-adultes/matieres-vivantes/index.html"
 to = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/ateliers-adultes/xxl/"
 
@@ -985,6 +989,10 @@ to = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/atelier
 [[redirects]]
 from = "/agenda/categorie/festival/index.html"
 to = "/agenda/par-type-d-evenement/festival/"
+
+[[redirects]]
+from = "/agenda/2027/la-nuit-du-modele-vivant/la-nuit-du-modele-vivant/index.html"
+to = "/agenda/2027/la-nuit-du-modele-vivant-1/la-nuit-du-modele-vivant/"
 
 [[redirects]]
 from = "/ateliers-publics-des-beaux-arts-de-marseille/cours-et-stages-adultes/modele-vivant/index.html"
@@ -1377,6 +1385,10 @@ to = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/atelier
 [[redirects]]
 from = "/agenda/types/co-production/music-cinema/index.html"
 to = "/agenda/co-production/music-cinema/"
+
+[[redirects]]
+from = "/agenda/2027/la-nuit-du-modele-vivant/exposition-nuit-du-modele-vivant/index.html"
+to = "/agenda/2027/la-nuit-du-modele-vivant-1/exposition-nuit-du-modele-vivant/"
 
 [[redirects]]
 from = "/pratiquer-en-amateur/ateliers-publics-des-beaux-arts-de-marseille/ateliers-adultes/photographie-post-photographie-1/index.html"
